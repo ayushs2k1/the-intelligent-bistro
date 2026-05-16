@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "The Intelligent Bistro",
+    "slug": "intelligent-bistro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "bistro",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F3ECDF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bistroviridien.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "The Intelligent Bistro uses your microphone so you can place orders by voice.",
+        "NSSpeechRecognitionUsageDescription": "The Intelligent Bistro uses speech recognition to understand your voice orders."
+      }
+    },
+    "android": {
+      "package": "com.bistroviridien.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F3ECDF"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow The Intelligent Bistro to use your microphone for voice ordering.",
+          "speechRecognitionPermission": "Allow The Intelligent Bistro to use speech recognition for voice ordering."
+        }
+      ]
+    ],
+    "extra": {
+      "apiBaseUrl": "http://192.168.1.159:4000"
+    }
+  }
+}
