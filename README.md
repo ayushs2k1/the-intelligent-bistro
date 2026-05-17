@@ -2,6 +2,18 @@
 
 A high-fidelity iOS ordering experience for a fictional Paris bistro, driven by an AI host named **Margaux**. Type or talk; she parses your order into structured cart actions and replies in character.
 
+## Screens
+
+| Carte du jour | Margaux — "surprise me" | Your table |
+|:-:|:-:|:-:|
+| <img src="docs/screenshots/01-carte.png" width="240" alt="Menu — carte du jour"/> | <img src="docs/screenshots/02-margaux-surprise.png" width="240" alt="Margaux suggesting a 3-course evening"/> | <img src="docs/screenshots/03-cart-four.png" width="240" alt="Cart with four items at €82.50"/> |
+| Editorial menu with category chips, search, and chef's-pick ribbons. | Margaux composes a full evening — escargots, coq au vin, Pinot Noir, tarte tatin — in one reply. | Quantity steppers, line totals, service compris, italic euro total. |
+
+| Add by intent | Cart updates live |
+|:-:|:-:|
+| <img src="docs/screenshots/04-margaux-followup.png" width="240" alt="Adding French onion soup and a glass of Pinot Noir"/> | <img src="docs/screenshots/05-cart-updated.png" width="240" alt="Updated cart with onion soup and two glasses of Pinot Noir"/> |
+| "Please add one French onion soup and Pinot Noir." → Margaux confirms with a pairing note. A follow-up ("Add another glass of Pinot Noir please") increments the line, not duplicates it. | The cart reflects each tool call in real time — same `applyActions` reducer the UI uses. |
+
 ## Stack
 
 | Layer | Tool |
